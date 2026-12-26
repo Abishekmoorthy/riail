@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riail: find the rule, see the source</title>
+<link rel="icon" href="/static/icon.svg">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <p class="brand"><strong lang="ga">Riail</strong> <span>Irish for “rule”</span></p>
+</header>
+<main>
+  <h1>Ask what the regulation says</h1>
+  <form id="form">
+    <label for="q">Your question</label>
+    <div class="row">
+      <input id="q" name="q" maxlength="300" minlength="3" required autocomplete="off"
+             placeholder="How long do we have to report a data breach?">
+      <button type="submit">Find the rule</button>
+    </div>
+    <fieldset>
+      <legend>Search in</legend>
+      <label><input type="radio" name="reg" value="" checked><span>All three</span></label>
+      <label><input type="radio" name="reg" value="GDPR"><span>GDPR</span></label>
+      <label><input type="radio" name="reg" value="DORA"><span>DORA</span></label>
+      <label><input type="radio" name="reg" value="AI Act"><span>EU AI Act</span></label>
+    </fieldset>
+  </form>
+  <section id="examples" aria-label="Example questions">
+    <h2>Try one of these</h2>
+    <ul>
+      <li><button type="button">How long do we have to report a personal data breach?</button></li>
+      <li><button type="button">How do banks report a major ICT incident?</button></li>
+      <li><button type="button">Is AI for filtering CVs high risk?</button></li>
+      <li><button type="button">What must contracts with ICT suppliers contain?</button></li>
+    </ul>
+  </section>
+  <section id="answer" aria-live="polite"></section>
+</main>
+<footer>Riail finds legal text. It does not give legal advice. Check the current version on EUR-Lex before you act.
+Text © European Union, eur-lex.europa.eu.</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

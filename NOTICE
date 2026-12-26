@@ -1,0 +1,98 @@
+Legal text: (c) European Union, https://eur-lex.europa.eu. Reformatted from the copies below.
+
+-----
+MIT License
+
+Copyright (c) 2026 6022 Labs
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-----
+MIT License
+
+Copyright (c) 2026 William Power (Powerworks)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+This license covers the editorial content (concept hubs, actor notes, obligation
+nodes, the build script) in this repository. The verbatim text of Regulation (EU)
+2022/2554 is © European Union, reused from EUR-Lex under the Commission's reuse
+policy (Decision 2011/833/EU) with source acknowledgment. See README.md.
+
+-----
+This repository contains two layers with different licence terms.
+
+═══════════════════════════════════════════════════════════════════════════
+1. The text of Regulation (EU) 2024/1689 (the EU AI Act)
+═══════════════════════════════════════════════════════════════════════════
+
+The body text of all Articles, Recitals, and Annexes — contained in the JSON
+files under data/<lang>/ — is published by the European Union.
+
+Reuse is authorised under Commission Decision 2011/833/EU of 12 December
+2011 on the reuse of Commission documents (OJ L 330, 14.12.2011, p. 39),
+provided that the source is acknowledged.
+
+  https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011D0833
+
+═══════════════════════════════════════════════════════════════════════════
+2. Structure, schema, metadata, and curation of this dataset
+═══════════════════════════════════════════════════════════════════════════
+
+Copyright (c) 2026 Dominion Intelligence AB
+
+The selection, JSON schema, identifiers, language-presence matrix, manifest,
+and curatorial choices in this repository are licensed under the Creative
+Commons Attribution 4.0 International Licence (CC BY 4.0).
+
+  https://creativecommons.org/licenses/by/4.0/
+
+You are free to share and adapt the material for any purpose, including
+commercially, provided you give appropriate credit to:
+
+  Sovereign AI Act, operated by Dominion Intelligence AB
+  https://www.regulatoryai.eu/
+  https://github.com/saidbazyar/eu-ai-act-corpus
+
+═══════════════════════════════════════════════════════════════════════════
+Disclaimer
+═══════════════════════════════════════════════════════════════════════════
+
+This dataset is provided for research, compliance support, and informational
+use. It is not legal advice. For binding interpretation of the EU AI Act,
+consult the official text on EUR-Lex and qualified legal counsel in the
+relevant Member State.
